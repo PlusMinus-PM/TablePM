@@ -1,0 +1,81 @@
+/* TablePM Dark-First Systems Design Color Tokens & Theme (theme.css) */
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Font Families */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-title: 'Outfit', var(--font-sans);
+  --font-mono: 'Fira Code', monospace;
+
+  /* HSL Base Theme (Dark-First Slate) */
+  --bg-canvas: hsl(220, 15%, 8%);
+  --bg-panel: hsl(220, 12%, 11%);
+  --bg-widget: hsl(220, 10%, 15%);
+  --bg-widget-hover: hsl(220, 10%, 20%);
+  --border-color: hsl(220, 12%, 18%);
+  --border-focus: hsl(190, 95%, 45%);
+
+  /* Typography Colors */
+  --text-primary: hsl(220, 20%, 90%);
+  --text-secondary: hsl(220, 10%, 65%);
+  --text-muted: hsl(220, 8%, 45%);
+  --text-inverse: hsl(220, 15%, 5%);
+
+  /* Operations Accent States (HSL tailored) */
+  --accent-cyan: hsl(190, 95%, 45%);       /* Active, Process Running, Focus */
+  --accent-emerald: hsl(145, 80%, 40%);    /* Stable, Safe, Complete, Success */
+  --accent-amber: hsl(45, 90%, 50%);       /* Warn, Diagnostics Warning, Modified */
+  --accent-crimson: hsl(0, 85%, 55%);      /* Error, Diagnostics Error, Panics */
+  --accent-magenta: hsl(285, 90%, 60%);    /* Build Cycles, Systems Spawn Alerts */
+
+  /* Alpha Overlays for Glassmorphism & Borders */
+  --overlay-accent: hsla(190, 95%, 45%, 0.1);
+  --overlay-error: hsla(0, 85%, 55%, 0.15);
+  --overlay-panel: rgba(22, 24, 29, 0.7);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  overflow: hidden;
+  height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-title);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+code, pre {
+  font-family: var(--font-mono);
+}
+
+/* Base Systems Elements Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-panel);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

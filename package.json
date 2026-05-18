@@ -1,0 +1,23 @@
+{
+  "name": "tablepm",
+  "version": "0.1.0",
+  "description": "The PM ecosystem-native workspace studio, orchestration dashboard, and operational command center.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "stress": "node tests/monorepo_stress.js",
+    "test": "node tests/execution_stress.js",
+    "stabilize": "node tests/stabilization.js"
+  },
+  "keywords": [
+    "tablepm",
+    "pm-ecosystem",
+    "observability",
+    "orchestration",
+    "workspace"
+  ],
+  "author": "TablePM Working Group",
+  "license": "CC-BY-4.0",
+  "dependencies": {}
+}

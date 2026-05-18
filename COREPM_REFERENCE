@@ -1,0 +1,14 @@
+Ecosystem Baseline Reference
+============================
+CorePM Version: 0.1.0
+Release Date: 2026-05-17
+Ecosystem Identity: ±
+
+This file acts as the formal compliance baseline for projects in the ± ecosystem.
+All compatible packages and product implementations must align with this version
+and declare compliance by referencing it in their manifest.yaml metadata.
+
+Guidelines:
+1. Product repositories must include a copy of this COREPM_REFERENCE file in their root directory.
+2. The corepm.version field in manifest.yaml must match the CorePM Version defined above.
+3. Keep this reference updated as product baseline specifications advance.

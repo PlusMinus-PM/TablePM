@@ -1,0 +1,21 @@
+# Declarative package manifest for TablePM (Table±)
+name: tablepm
+version: 0.1.0
+summary: The ecosystem-native workspace studio, orchestration dashboard, and operational command center of the ± ecosystem.
+corepm:
+  version: 0.1.0
+  reference: COREPM_REFERENCE
+license: CC-BY-4.0
+authors:
+  - name: TablePM Working Group
+    email: stewards@tablepm.org
+repository:
+  type: git
+  url: https://github.com/plus-ecosystem/tablepm.git
+dependencies: {}
+metadata:
+  stability: specification
+  capabilities:
+    - fs.read: ["*"]          # Local workspace parsing, crawler, and config loading
+    - fs.write: ["*"]         # Write local caches, logs, and workspace indicators (.pm_workspace/)
+    - proc.exec: ["*"]        # Orchestrate and stream subprocess engines (OPM, VPM, LSPPM, FormatPM, PkgPM)
